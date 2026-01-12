@@ -5,7 +5,7 @@ function ProjectCard({
   url,
 }: {
   title: string;
-  desc: string;
+  desc?: string;
   url?: string;
 }) {
   return (
